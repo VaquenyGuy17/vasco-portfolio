@@ -55,11 +55,11 @@ function Keyboard() {
 
         for (let c = 0; c < row.length; c++) {
             const keyWidth = row[c] * unitWidth;
-            
+
             keys.push(
-                <mesh 
-                    key={`key-${r}-${c}`} 
-                    position={[currentX + keyWidth / 2, 0.01, currentZ]} 
+                <mesh
+                    key={`key-${r}-${c}`}
+                    position={[currentX + keyWidth / 2, 0.01, currentZ]}
                     material={keyMaterial}
                 >
                     <boxGeometry args={[keyWidth, 0.02, keyHeight]} />
@@ -93,11 +93,6 @@ function StylizedLaptop() {
             // Add a slight tilt wobble
             groupRef.current.rotation.z = Math.sin(state.clock.elapsedTime * 0.5) * 0.05;
             groupRef.current.rotation.x = Math.sin(state.clock.elapsedTime * 0.3) * 0.05 + 0.2;
-
-            // Smooth pop-in animation on load
-            if (groupRef.current.scale.x < 1.79) {
-                groupRef.current.scale.lerp(new THREE.Vector3(1.8, 1.8, 1.8), delta * 5);
-            }
         }
     });
 
@@ -117,8 +112,7 @@ function StylizedLaptop() {
 
     return (
         <Float speed={2} rotationIntensity={0.2} floatIntensity={1}>
-            {/* Start at scale 0 so it smoothly pops into view, and turned away so it rotates towards the user */}
-            <group ref={groupRef} scale={0} rotation={[0, 175, 0]}>
+            <group ref={groupRef} scale={1.8} rotation={[0, 175, 0]}>
                 {/* Laptop Base (Keyboard area) */}
                 <mesh position={[0, 0, 0]} material={darkMaterial}>
                     <boxGeometry args={[3.2, 0.1, 2.2]} />
