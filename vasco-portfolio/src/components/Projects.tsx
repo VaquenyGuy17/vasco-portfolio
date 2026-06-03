@@ -1,6 +1,4 @@
 import { motion } from 'framer-motion';
-import { ExternalLink, Monitor, Server, Database, Brain, Activity, Image as ImageIcon, Gamepad2 } from 'lucide-react';
-
 const projects = [
     {
         id: 1,

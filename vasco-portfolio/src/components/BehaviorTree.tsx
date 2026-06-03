@@ -1,7 +1,5 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
-import { Brain, Database, Users, Code } from 'lucide-react';
-
 const treeNodes = [
     {
         id: 1,
