@@ -47,14 +47,25 @@ const treeNodes = [
     },
     {
         id: 5,
-        title: "Independent Projects",
-        subtitle: "Full-Stack & Game Development",
+        title: "Thesis Project with Company",
+        subtitle: "Railes, Muvu Technologies",
+        date: "2026",
+        year: "2026",
+        description: "Thesis project made in collaboration with Railes about using different AI and ML techniques to optimize multi-stage processes in the industrial sector.",
+        icon: "💼",
+        theme: "border-blue-500/50 bg-blue-500/10 shadow-[0_0_15px_rgba(59,130,246,0.4)] text-blue-400",
+        tags: ["AI", "Machine Learning", "Optimization"]
+    },
+    {
+        id: 6,
+        title: "Freelancing and Personal Work",
+        subtitle: "Independent",
         date: "Continuous",
         year: "Now",
-        description: "Built the TRAILBLAZING sustainability project and implemented A* pathfinding algorithms in a custom 3D Horror devlog.",
-        icon: "🚀",
+        description: "Independent personal projects made for portfolio on Github and some freelancing AI training jobs on platforms like Outlier and Alligner.",
+        icon: "💻",
         theme: "border-orange-500/50 bg-orange-500/10 shadow-[0_0_15px_rgba(249,115,22,0.4)] text-orange-400",
-        tags: ["Full-Stack", "CGI", "A* Pathfinding", "React"]
+        tags: ["Freelance", "AI Training", "Portfolio"]
     }
 ];
 

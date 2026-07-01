@@ -127,11 +127,11 @@ function App() {
             <div className="bg-[#0f172a] p-8 rounded-3xl border border-white/5 flex flex-col items-center justify-center text-center shadow-2xl">
               <span className="text-3xl mb-2">🎓</span>
               <h3 className="text-2xl font-bold text-white mb-1">2+</h3>
-              <p className="text-xs text-slate-400 tracking-wider uppercase">Degrees in Prog.</p>
+              <p className="text-xs text-slate-400 tracking-wider uppercase">Degrees Completed</p>
             </div>
             <div className="bg-[#0f172a] p-8 rounded-3xl border border-white/5 flex flex-col items-center justify-center text-center shadow-2xl">
               <span className="text-3xl mb-2">💻</span>
-              <h3 className="text-2xl font-bold text-[#38bdf8] mb-1">20+</h3>
+              <h3 className="text-2xl font-bold text-[#38bdf8] mb-1">50+</h3>
               <p className="text-xs text-slate-400 tracking-wider uppercase">Projects Done</p>
             </div>
             <div className="bg-[#0f172a] p-8 rounded-3xl border border-white/5 flex flex-col items-center justify-center text-center shadow-2xl">

@@ -12,12 +12,12 @@ const projects = [
     },
     {
         id: 2,
-        title: "TRAILBLAZING Sustainability",
-        date: "2023",
-        description: "Full-stack sustainability tracking application aimed at coordinating environmental actions and resource management.",
-        icon: "🌱",
-        theme: "border-emerald-500/30 bg-emerald-500/10 shadow-[0_0_15px_rgba(16,185,129,0.2)]",
-        tags: ["React", "Node.js", "Express", "MongoDB", "TailwindCSS"],
+        title: "Thesis Project with Company",
+        date: "2026",
+        description: "Thesis project made in collaboration with Railes about using different AI and ML techniques to optimize multi-stage processes in the industrial sector.",
+        icon: "🏭",
+        theme: "border-blue-500/30 bg-blue-500/10 shadow-[0_0_15px_rgba(59,130,246,0.2)]",
+        tags: ["AI", "Machine Learning", "Industrial Optimization"],
         link: "#"
     },
     {
